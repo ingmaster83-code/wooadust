@@ -7,7 +7,7 @@ OUT = ROOT / "_site"
 BASE = "https://wooadust.wooahouse.com"
 SITE = "우아미세먼지"
 ICON = "😷"
-NAVER_TOKEN = ""  # 네이버 서치어드바이저 소유확인 메타 태그 값
+NAVER_TOKEN = "5cbdc3bd22a8fea294497766041cd3b06cc0dbfa"  # 네이버 서치어드바이저 소유확인 메타 태그 값
 esc = html.escape
 
 NAV = [("미세먼지 기록", "/"), ("지역별", "/region/"), ("날짜별", "/date/"), ("순위", "/ranking/"), ("이용 안내", "/guide/")]
